@@ -1,0 +1,17 @@
+{
+ "name": "rob4_dawn",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4948,
+ "chance": 0.8008,
+ "first10_loss": 0.97033,
+ "last10_loss": 0.30976,
+ "gpu_h": 0.055,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 13:49",
+ "notes": "DAWN (Nguyen et al. 2025): a diffusion motion director predicts dense pixel motion, a diffusion action expert follows it. Workshop: motion from block matching on 8 x 8 blocks; open loop, normalised actions; with the images of other frames 0.9799 (information); 13.2 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
